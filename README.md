@@ -47,12 +47,44 @@ Demonstrates the ability to model transactional e-commerce data, build multi-pag
 
 ---
 
+### 3️⃣ PO Tracking Dashboard - Procurement Control & Data Quality Audit
+**Description:**
+An end-to-end procurement analytics project for a construction company. It turns raw purchase-order exports (1,428 POs and 12,839 PO lines) into a decision-ready control dashboard that answers four management questions: where the money is, who approves fast or slow, which orders carry risk, and what is aging.
+The dataset is fully anonymized (fictitious company, project, supplier and buyer names; amounts and quantities perturbed) while keeping every business rule intact.
+
+**Key Features:**
+* 5-page report: Executive Overview, Procurement & Supplier Performance, Risk & Data Quality, Operations & Cash Exposure, and an Insights page
+* Star schema: Fact_PO + Fact_POLines + Dim_Date, with an active (Creation Date) and an inactive (Approved Date) relationship handled via USERELATIONSHIP
+* Data-quality engine: 5 automatic rules (over-delivery, amount-vs-quantity gap, status mismatch, negative amounts, missing location) flagging 266 POs (18.6%)
+* PO aging analysis (0-15 / 16-30 / 31-60 / +60 days) with a critical-delay KPI, plus cash exposure by payment terms (39 free-text terms classified into 4 groups with DAX)
+* Over-delivery tolerance parameter to separate normal bulk-material variance from real exceptions
+* Report-page Tooltip and Drill-through to PO line items and receipt details
+* Dynamic Insights page: 8 text measures that rewrite themselves with every filter
+* Custom navigation sidebar, bookmark-based reset button and a dark navy theme
+
+**Skills Used:**
+Power BI, DAX, Data Modeling (Star Schema), Power Query, Python (data anonymization), Data Storytelling
+
+**Purpose:**
+Demonstrates the ability to clean messy operational exports, model them correctly, build data-quality controls, and communicate findings to management.
+
+**📄 Dashboard Preview:** [PO Tracking 2026 (PDF)](PO-Tracking-2026/PO_Tracking_2026_Vanguard.pdf)
+**📊 Dataset (anonymized):** [PO_Tracking_2026_Portfolio_Data.xlsx](PO-Tracking-2026/PO_Tracking_2026_Portfolio_Data.xlsx)
+
+| Executive Overview | Risk & Data Quality |
+|---|---|
+| ![Executive Overview](PO-Tracking-2026/screenshots/01-overview.png) | ![Risk & Data Quality](PO-Tracking-2026/screenshots/03-risk-dq.png) |
+
+---
+
 ## 🛠 Skills Demonstrated
 * Data Modeling (Star Schema, Snowflake Schema, Relationships)
 * DAX Calculations & KPIs
 * Power Query (Data Cleaning & Transformation)
 * Interactive Dashboard Design
 * Data Storytelling & Business Insights
+* Data Quality Rules & Anomaly Flagging
+* Python Automation (data anonymization)
 
 ---
 
