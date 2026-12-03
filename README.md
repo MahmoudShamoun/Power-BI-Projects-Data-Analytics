@@ -69,11 +69,7 @@ Power BI, DAX, Data Modeling (Star Schema), Power Query, Python (data anonymizat
 Demonstrates the ability to clean messy operational exports, model them correctly, build data-quality controls, and communicate findings to management.
 
 **📄 Dashboard Preview:** [PO Tracking 2026 (PDF)](PO-Tracking-2026/PO_Tracking_2026_Vanguard.pdf)
-**📊 Dataset (anonymized):** [PO_Tracking_2026_Portfolio_Data.xlsx](PO-Tracking-2026/PO_Tracking_2026_Portfolio_Data.xlsx)
-
-| Executive Overview | Risk & Data Quality |
-|---|---|
-| ![Executive Overview](PO-Tracking-2026/screenshots/01-overview.png) | ![Risk & Data Quality](PO-Tracking-2026/screenshots/03-risk-dq.png) |
+**📊 Dataset (anonymized):** [PO_Tracking_2026_Portfolio_Data.xlsx](PO-Tracking-2026/PO_Tracking_2026_Portfolio_Data.xlsx)|
 
 ---
 
