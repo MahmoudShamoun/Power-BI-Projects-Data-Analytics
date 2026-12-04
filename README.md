@@ -68,7 +68,7 @@ Power BI, DAX, Data Modeling (Star Schema), Power Query, Python (data anonymizat
 **Purpose:**
 Demonstrates the ability to clean messy operational exports, model them correctly, build data-quality controls, and communicate findings to management.
 
-**📄 Dashboard Preview:** [PO Tracking 2026 (PDF)](PO-Tracking-2026/PO_Tracking_2026_Vanguard.pdf)
+**📄 Dashboard Preview:** [PO Tracking 2026 (PDF)](03-PO Tracking Dashboard/Docs/PO_Tracking_2026_Vanguard.pdf)
 
 ---
 
