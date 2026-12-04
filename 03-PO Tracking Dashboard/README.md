@@ -11,7 +11,7 @@
 
 ---
 
-**📄 Dashboard Preview:** [Download the full report as PDF](Docs/PO_Tracking_2026_Vanguard.pdf)
+**📄 Dashboard Preview:** [Download the full report as PDF](Docs/PO Tracking 2026 Vanguard.pdf)
 
 > The report is not published to the web. The PDF and the screenshots below show every page, including the Tooltip and the Drill-through page.
 
