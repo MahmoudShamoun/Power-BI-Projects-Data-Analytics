@@ -11,7 +11,7 @@
 
 ---
 
-**📄 Dashboard Preview:** [Download the full report as PDF](Docs/PO Tracking 2026 Vanguard.pdf)
+**📄 Dashboard Preview:** [Download the full report as PDF](https://github.com/MahmoudShamoun/Power-BI-Projects-Data-Analytics/blob/main/03-PO%20Tracking%20Dashboard/Docs/PO%20Tracking%202026%20Vanguard.pdf)
 
 > The report is not published to the web. The PDF and the screenshots below show every page, including the Tooltip and the Drill-through page.
 
